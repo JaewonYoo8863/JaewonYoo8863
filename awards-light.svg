@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" role="img" aria-label="Two grand prizes in 2026">
+<rect x="1" y="1" width="586" height="138" rx="16" fill="#f5f7ff" stroke="#d3dbf5" stroke-width="1.5"/>
+<g fill="none" stroke="#e07b12" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" transform="translate(38,42)"><path d="M10 0 H40 V20 A15 15 0 0 1 10 20 Z"/><path d="M10 5 H0 C0 17 5 21 11 22 M40 5 H50 C50 17 45 21 39 22"/><path d="M25 35 V46 M13 52 H37"/></g>
+<text x="118" y="52" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="800" fill="#101734">Grand Prize</text>
+<text x="558" y="51" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="16" fill="#56618a">Sep. 2026</text>
+<text x="118" y="83" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#101734">Gangwon Regional AI·SW Festival</text>
+<text x="118" y="109" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#56618a">Gangwon region, 2026</text>
+<rect x="613" y="1" width="586" height="138" rx="16" fill="#f5f7ff" stroke="#d3dbf5" stroke-width="1.5"/>
+<g fill="none" stroke="#e07b12" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" transform="translate(650,42)"><path d="M10 0 H40 V20 A15 15 0 0 1 10 20 Z"/><path d="M10 5 H0 C0 17 5 21 11 22 M40 5 H50 C50 17 45 21 39 22"/><path d="M25 35 V46 M13 52 H37"/></g>
+<text x="730" y="52" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="800" fill="#101734">Grand Prize</text>
+<text x="1170" y="51" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="16" fill="#56618a">Jul. 2026</text>
+<text x="730" y="83" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#101734">X+AI·SW Convergence Project</text>
+<text x="730" y="109" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#56618a">Kangwon National University, 2026</text>
+</svg>
